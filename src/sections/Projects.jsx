@@ -6,9 +6,15 @@ import { PROJECTS } from '../data/portfolio'
 import bgLeaves from '../assets/bg-leaves.webp'
 import fgLeaves from '../assets/fg-plants.webp'
 import project1Img from '../assets/project-1.png'
+import project2Img from '../assets/project-2.png'
+import project3Img from '../assets/project-3.png'
+import project4Img from '../assets/project-4.png'
 
 const LOCAL_IMAGES = {
   'css-shape-generator': project1Img,
+  'portfolio-v4': project2Img,
+  'productivity-dashboard': project3Img,
+  'skymart': project4Img,
 }
 
 const Projects = () => {
@@ -60,56 +66,46 @@ const Projects = () => {
         className="pointer-events-none absolute inset-0 h-full w-full select-none object-cover drop-shadow-xl drop-shadow-black/40 z-10"
       />
 
-      <div ref={containerRef} className="w-full px-6 py-24 sm:px-10 lg:px-[5vw]">
-        <div className="w-full flex justify-center items-center py-16">
-          <h2 className="font-instrument text-[clamp(3rem,7vw,7rem)] leading-[0.85] tracking-tighter">
+      <div ref={containerRef} className=" w-full px-6 py-24 sm:px-10 lg:px-[5vw]">
+        <div className="sticky top-0 md:h-screen w-full flex justify-center items-center py-16">
+          <h2 className="font-instrument text-[clamp(8rem,12vw,18rem)] leading-[0.85] tracking-tighter">
             Projects
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 gap-x-8 gap-y-24 md:grid-cols-2 lg:gap-x-12 lg:gap-y-32 md:p-18">
-          <article className="hidden md:block" />
-
-          {PROJECTS.map((project, index) => {
-            const needsLeadingSpacer = index > 0 && index % 2 === 0
-            return (
-              <>
-                {needsLeadingSpacer && (
-                  <article key={`spacer-${index}`} className="hidden md:block" />
-                )}
-                <ProjectCard
-                  key={project.id}
-                  project={project}
-                  localImage={LOCAL_IMAGES[project.id]}
-                />
-              </>
-            )
-          })}
+        <div className="flex flex-col gap-24 lg:gap-32 w-full md:px-12 py-12">
+          {PROJECTS.map((project, index) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              localImage={LOCAL_IMAGES[project.id]}
+              index={index}
+            />
+          ))}
         </div>
       </div>
     </section>
   )
 }
 
-// ── Project Card ─────────────────────────────────────────────
-const ProjectCard = ({ project, localImage }) => {
+const ProjectCard = ({ project, localImage, index }) => {
   const resolvedImage = localImage ?? project.image
+  const isRightAligned = index % 2 !== 0
 
   return (
-    <article className="group">
-      <a href={project.link} className="block">
+    <article className={`group w-full md:w-[60%] ${isRightAligned ? 'md:self-end md:ml-auto' : 'md:self-start md:mr-auto'}`}>
+      <a href={project.link} target="_blank" rel="noreferrer" className="block">
         <div
-          className="relative aspect-4/3 overflow-hidden rounded-xl border border-[#CAAB67] shadow-2xl"
+          className="relative overflow-hidden rounded-xl border border-[#CAAB67] shadow-2xl"
           style={{ backgroundColor: project.bg }}
         >
           {resolvedImage ? (
             <img
               src={resolvedImage}
               alt={project.title}
-              className="h-full w-full object-cover group-hover:scale-110 transition-all duration-700 ease-in-out"
+              className="h-full w-full object-cover group-hover:scale-105 transition-all duration-700 ease-in-out"
             />
           ) : (
-            // Placeholder when no image is set
             <div className="flex h-full w-full items-center justify-center">
               <span className="font-instrument text-2xl italic text-white/40">
                 {project.title}

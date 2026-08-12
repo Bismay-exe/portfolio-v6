@@ -1,9 +1,3 @@
-// ─────────────────────────────────────────────────────────────
-// src/data/portfolio.js
-// Single source of truth for all portfolio content.
-// Update here and it propagates across every section automatically.
-// ─────────────────────────────────────────────────────────────
-
 export const INFO = {
   name: 'Bismay',
   fullName: 'Bismay Sundar Mahanta',
@@ -12,16 +6,13 @@ export const INFO = {
   subtitle: 'UI/UX Designer',
   email: 'bismaysundarmahanta@gmail.com',
   github: 'https://github.com/Bismay-exe',
-  linkedin: 'https://linkedin.com/in/bismay', // update with your real URL
+  linkedin: 'https://linkedin.com/in/bismay',
   location: 'India',
   bio: `I'm a full stack developer and designer who builds digital systems where design meets engineering.
 I care deeply about performance, interaction design, and creating experiences that feel alive.
 Currently exploring GSAP, WebGL, and generative design.`,
 }
 
-// ─────────────────────────────────────────────────────────────
-// SKILLS — grouped by discipline
-// ─────────────────────────────────────────────────────────────
 export const SKILL_GROUPS = [
   {
     title: 'CREATIVE FRONTEND',
@@ -49,57 +40,51 @@ export const SKILL_GROUPS = [
   },
 ]
 
-// ─────────────────────────────────────────────────────────────
-// PROJECTS
-// ─────────────────────────────────────────────────────────────
 export const PROJECTS = [
-  {
-    id: 'aster',
-    title: 'Aster',
-    year: '2026',
-    description:
-      'A personal finance experience designed to make spending, saving, and financial patterns easier to understand.',
-    image: 'https://images.openai.com/static-rsc-4/ATfu-eCRUh6stwq89YbLWmjcT1POh0nVqNojBE0l8mQu5P4P0SaL7qcyxBtJkP0EwGH8yI938Zikhf2OQmJve3CwtIq545WdCTJlfk0vu8K3HSThbdPW8tIwy6k2CxMYysogA9q3xSofPFr-DmtexokTTuy7SH4hvQvDMcfFFUm3zPxtLsvX68xWuVrygaEY?purpose=fullsize',
-    link: '#',
-    bg: '#5288c5',
-    number: '01',
-  },
   {
     id: 'css-shape-generator',
     title: 'CSS-Shape-Generator',
-    year: '2026',
+    year: '2025',
     description:
       'A fast visual tool to craft advanced CSS shapes and instantly export clean, usable code for real-world layouts.',
-    image: null, // set to local import path or URL
-    link: '#',
+    image: null,
+    link: 'https://css-shape-generator-pro.vercel.app/',
     bg: '#e5dcc9',
+    number: '01',
+  },
+  {
+    id: 'portfolio-v4',
+    title: 'Portfolio-V4',
+    year: '2025',
+    description:
+      'A modern bento-inspired portfolio blending modular layouts, fluid animations, and interactive design with a strong focus on clean aesthetics.',
+    image: null,
+    link: 'https://bismay-portfolio-v4.vercel.app/',
+    bg: '#5288c5',
     number: '02',
   },
   {
-    id: 'project-3',
-    title: 'Project Three',
+    id: 'productivity-dashboard',
+    title: 'Productivity Dashboard',
     year: '2026',
-    description: 'A short description of what this project is and why it exists.',
+    description: 'A single-page productivity web app built using core web technologies (structure, styling, and interactivity).',
     image: null,
-    link: '#',
+    link: 'https://cohort-3-0-assignment09.vercel.app/',
     bg: '#d6e0d3',
     number: '03',
   },
   {
-    id: 'project-4',
-    title: 'Project Four',
+    id: 'skymart',
+    title: 'SkyMart',
     year: '2026',
-    description: 'A short description of what this project is and why it exists.',
+    description: 'SkyMart is a premium, modern e-commerce web application built as part of the COHORT 3.0 curriculum. It features a stunning glassmorphism design, robust data routing, seamless global state management, and per-user data persistence.',
     image: null,
-    link: '#',
+    link: 'https://cohort-3-0-assignment10.vercel.app/',
     bg: '#c8d8e8',
     number: '04',
   },
 ]
 
-// ─────────────────────────────────────────────────────────────
-// EXPERIENCE — timeline entries (newest first)
-// ─────────────────────────────────────────────────────────────
 export const EXPERIENCE = [
   {
     id: 'exp-1',
@@ -133,9 +118,6 @@ export const EXPERIENCE = [
   },
 ]
 
-// ─────────────────────────────────────────────────────────────
-// NAV LINKS
-// ─────────────────────────────────────────────────────────────
 export const NAV_LINKS = [
   { label: 'About',      href: '#about' },
   { label: 'Skills',     href: '#skills' },
