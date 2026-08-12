@@ -6,7 +6,7 @@ export const INFO = {
   subtitle: 'UI/UX Designer',
   email: 'bismaysundarmahanta@gmail.com',
   github: 'https://github.com/Bismay-exe',
-  linkedin: 'https://linkedin.com/in/bismay',
+  linkedin: 'https://linkedin.com/in/bismay-sundar-mahanta/',
   location: 'India',
   bio: `I'm a full stack developer and designer who builds digital systems where design meets engineering.
 I care deeply about performance, interaction design, and creating experiences that feel alive.

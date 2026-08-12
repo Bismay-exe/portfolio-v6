@@ -113,12 +113,15 @@ const ProjectCard = ({ project, localImage, index }) => {
             </div>
           )}
 
-          <span className="absolute left-5 top-5 font-space-mono text-[9px] tracking-[0.25em] text-black/40">
-            {project.number}
-          </span>
-          <span className="absolute bottom-5 right-5 font-instrument text-sm italic text-black/40">
-            ↗
-          </span>
+          <div className='absolute inset-0 h-full w-full bg-black/15 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 ease-in-out'>
+            <div className='h-35 w-35 rounded-full bg-[#FBA146]/0 flex justify-center items-center'>
+              <svg className="text-[#F7F2E5] group-hover:-rotate-45 rotate-0 transition-transform duration-300 ease-in-out"
+                xmlns="http://www.w3.org/2000/svg" width="84" height="84" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="2"
+                  d="M16 5c0 .742.733 1.85 1.475 2.78c.954 1.2 2.094 2.247 3.401 3.046C21.856 11.425 23.044 12 24 12m0 0c-.956 0-2.145.575-3.124 1.174c-1.307.8-2.447 1.847-3.401 3.045C16.733 17.15 16 18.26 16 19m8-7H0" />
+              </svg>
+            </div>
+          </div>
         </div>
       </a>
 
